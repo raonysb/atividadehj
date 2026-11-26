@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sistema de estudos interativo sobre Produção do Conhecimento Científico, Tecnológico e Disrupção.">
+  <title>EstudaProva | Produção do Conhecimento</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="EstudaProva início"><span class="brand-mark">E</span><span>Estuda<span class="brand-light">Prova</span></span></a>
+    <span class="course-label">PRODUÇÃO DO CONHECIMENTO</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">PREPARAÇÃO PARA A AVALIAÇÃO</p>
+        <h1>Estude. Pratique.<br><span>Chegue preparado.</span></h1>
+        <p class="hero-copy">Duas etapas de estudo: as 12 questões previstas pelo professor e mais 12 questões extras baseadas no guia e nos slides.</p>
+      </div>
+      <div class="hero-card">
+        <span class="hero-card-label">SEU TREINO</span>
+        <strong>24</strong>
+        <span>questões disponíveis</span>
+        <div class="hero-progress"><i></i></div>
+        <small>Feedback imediato e respostas comentadas</small>
+      </div>
+    </section>
+
+    <nav class="tabs" aria-label="Áreas de estudo">
+      <button class="tab active" data-screen="professor"> <span>01</span> Prova do professor <b>12 questões</b></button>
+      <button class="tab" data-screen="extras"><span>02</span> Banco extra <b>12 questões</b></button>
+    </nav>
+
+    <section class="screen active" id="screen-professor">
+      <div class="section-heading">
+        <div><p class="eyebrow">ETAPA 01 · PRIORIDADE</p><h2>Questões indicadas pelo professor</h2><p>As questões seguem os assuntos e a ordem descritos no áudio. Nas dissertativas, compare sua resposta com um modelo.</p></div>
+        <div class="score-pill"><span id="score-professor">0</span><small> respondidas corretamente</small></div>
+      </div>
+      <div class="quiz-layout">
+        <aside class="question-nav">
+          <h3>QUESTÕES</h3>
+          <div id="nav-professor" class="nav-grid"></div>
+          <div class="legend"><span class="dot done"></span> Correta <span class="dot wrong"></span> Revisar <span class="dot current"></span> Atual</div>
+        </aside>
+        <article class="question-card" id="card-professor">
+          <div class="question-meta"><span id="number-professor">QUESTÃO 01 DE 12</span><span class="type-tag" id="type-professor">OBJETIVA</span></div>
+          <div class="question-progress"><i id="progress-professor"></i></div>
+          <h3 id="prompt-professor"></h3>
+          <p id="hint-professor" class="question-hint"></p>
+          <div id="answers-professor" class="answers"></div>
+          <div id="feedback-professor" class="feedback" aria-live="polite"></div>
+          <div class="card-actions">
+            <button class="text-button" id="show-professor">Ver resposta correta</button>
+            <div><button class="secondary-button" id="prev-professor">Anterior</button><button class="primary-button" id="next-professor">Próxima questão <span>→</span></button></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="screen" id="screen-extras">
+      <div class="section-heading">
+        <div><p class="eyebrow">ETAPA 02 · REFORÇO</p><h2>Banco de questões extras</h2><p>12 perguntas novas, elaboradas a partir dos conteúdos do guia de estudos e dos slides mencionados nele.</p></div>
+        <div class="score-pill"><span id="score-extras">0</span><small> respondidas corretamente</small></div>
+      </div>
+      <div class="quiz-layout">
+        <aside class="question-nav">
+          <h3>QUESTÕES</h3>
+          <div id="nav-extras" class="nav-grid"></div>
+          <div class="legend"><span class="dot done"></span> Correta <span class="dot wrong"></span> Revisar <span class="dot current"></span> Atual</div>
+        </aside>
+        <article class="question-card" id="card-extras">
+          <div class="question-meta"><span id="number-extras">QUESTÃO 01 DE 12</span><span class="type-tag" id="type-extras">OBJETIVA</span></div>
+          <div class="question-progress"><i id="progress-extras"></i></div>
+          <h3 id="prompt-extras"></h3>
+          <p id="hint-extras" class="question-hint"></p>
+          <div id="answers-extras" class="answers"></div>
+          <div id="feedback-extras" class="feedback" aria-live="polite"></div>
+          <div class="card-actions">
+            <button class="text-button" id="show-extras">Ver resposta correta</button>
+            <div><button class="secondary-button" id="prev-extras">Anterior</button><button class="primary-button" id="next-extras">Próxima questão <span>→</span></button></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="study-note">
+      <div class="note-icon">i</div>
+      <div><strong>Como usar este material</strong><p>Responda antes de revelar a solução. Se errar, o sistema mostra a alternativa correta e uma explicação. Nas questões 11 e 12, escreva sua resposta e depois abra o modelo para conferir os pontos essenciais.</p></div>
+    </section>
+    <footer>Material de revisão · Produção do Conhecimento Científico, Tecnológico e Disrupção</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
